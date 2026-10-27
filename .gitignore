@@ -2,6 +2,7 @@
 __pycache__/
 *.py[cod]
 .env
+securecloud.db
+uploads/
 instance/
 .pytest_cache/
-.coverage
